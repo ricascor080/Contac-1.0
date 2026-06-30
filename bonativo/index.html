@@ -1,0 +1,857 @@
+﻿<!DOCTYPE html>
+<!--
+	Bonativo by TEMPLATE STOCK
+	templatestock.co @templatestock
+	Released for free under the Creative Commons Attribution 3.0 license (templated.co/license)
+-->
+
+<html lang="es">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contac</title>
+
+        <!-- Bootstrap -->
+        <link href="bootstrap/css/bootstrap.min.css" rel="stylesheet">
+        <link href="css/style.css" rel="stylesheet" type="text/css">
+        <link href="css/flexslider.css" rel="stylesheet" type="text/css">
+        <link href="icons/css/ionicons.min.css" rel="stylesheet" type="text/css">
+        <link href="icons/css/simple-line-icons.css" rel="stylesheet" type="text/css">
+       
+        <!--revolution slider setting css-->
+        <link href="rs-plugin/css/settings.css" rel="stylesheet">
+        <link href="css/prettyPhoto.css" rel="stylesheet" type="text/css" />
+        <!-- Diseño Moderno 2026 -->
+        <link href="css/modern.css" rel="stylesheet" type="text/css">
+        <!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
+        <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+        <!--[if lt IE 9]>
+          <script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
+          <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+        <![endif]-->
+    </head>
+    <body data-spy="scroll" data-target=".navbar" data-offset="80">
+
+    <!-- Loader de página épico -->
+    <div id="page-loader">
+      <div class="loader-orb loader-orb-1"></div>
+      <div class="loader-orb loader-orb-2"></div>
+      <div class="loader-orb loader-orb-3"></div>
+      <div class="loader-content">
+        <div class="loader-logo-wrap">
+          <img src="images/logo.png" alt="ConTac Logo" class="loader-logo-img" id="loaderLogoImg">
+          <div class="loader-logo-ring"></div>
+          <div class="loader-logo-ring loader-ring-2"></div>
+        </div>
+        <div class="loader-name" id="loaderName">
+          <span class="loader-letter" data-i="0">C</span>
+          <span class="loader-letter" data-i="1">O</span>
+          <span class="loader-letter" data-i="2">N</span>
+          <span class="loader-letter loader-accent" data-i="3">T</span>
+          <span class="loader-letter loader-accent" data-i="4">A</span>
+          <span class="loader-letter loader-accent" data-i="5">C</span>
+        </div>
+        <p class="loader-tagline" id="loaderTagline">Despacho de Asesoría Contable</p>
+        <p class="loader-location" id="loaderLocation">
+          <i class="ion-ios-location-outline"></i> Tacámbaro, Michoacán
+        </p>
+        <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+      </div>
+    </div>
+
+
+        <!-- Ticker fiscal SAT -->
+        <div class="fiscal-ticker" id="fiscalTicker">
+          <div class="ticker-label"><i class="ion-ios-calendar-outline"></i> SAT 2026</div>
+          <div class="ticker-track">
+            <div class="ticker-inner" id="tickerInner">
+              <span class="tick-item"><i class="ion-ios-calendar-outline"></i> <strong>17 Jul 2026</strong> — Declaración Mensual ISR/IVA (Personas Morales)</span>
+              <span class="tick-item"><i class="ion-ios-calendar-outline"></i> <strong>17 Jul 2026</strong> — DIOT Junio 2026</span>
+              <span class="tick-item"><i class="ion-ios-calendar-outline"></i> <strong>31 Jul 2026</strong> — Declaración Anual Personas Físicas (prórroga)</span>
+              <span class="tick-item"><i class="ion-ios-calendar-outline"></i> <strong>17 Ago 2026</strong> — Declaración Mensual ISR/IVA Julio</span>
+              <span class="tick-item"><i class="ion-ios-calendar-outline"></i> <strong>17 Ago 2026</strong> — DIOT Julio 2026</span>
+              <span class="tick-item"><i class="ion-ios-calendar-outline"></i> <strong>15 Sep 2026</strong> — Pagos Provisionales 3er Trimestre</span>
+              <span class="tick-item"><i class="ion-ios-calendar-outline"></i> <strong>17 Oct 2026</strong> — Declaración Mensual ISR/IVA Septiembre</span>
+              <span class="tick-item tick-urgent"><i class="ion-android-warning"></i> <strong>¡No pierdas recargos!</strong> — Contáctanos antes de tu fecha límite</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Static navbar -->
+        <nav class="navbar navbar-default navbar-fixed-top before-color">
+            <div class="container">
+                <div class="navbar-header">
+                    <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar" aria-controls="navbar">
+                        <span class="sr-only">Alternar navegación</span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                    </button>
+                    <a class="navbar-brand alo" href="index.html">
+                        <img src="images/logo.png" alt="ConTac" class="brand-logo">
+                        <span class="brand-text">Contac</span>
+                    </a>
+                </div>
+                <div id="navbar" class="navbar-collapse collapse">
+                    <ul class="nav navbar-nav navbar-right scroll-to">
+                        <li class="active"><a href="#home">Inicio</a></li>
+                        <li><a href="#about">Nosotros</a></li>
+                        <li><a href="#services">Servicios</a></li>
+                        <li><a href="#work">Casos</a></li>
+                        <li><a href="#blog">Noticias</a></li>
+                        <li><a href="#contact">Contacto</a></li>
+                        <li class="nav-cta-item"><a href="https://wa.me/524591075868?text=Hola%2C%20me%20gustar%C3%ADa%20informaci%C3%B3n%20sobre%20sus%20servicios%20contables." target="_blank" class="nav-cta-pill"><i class="ion-ios-chatbubble-outline"></i> Cotizar ahora</a></li>
+                    </ul>
+                </div><!--/.nav-collapse -->
+            </div><!--/.container-fluid -->
+        </nav>
+
+
+        <div class="fullwidthbanner" id="home">
+            <canvas id="hero-particles"></canvas>
+            <div class="tp-banner">
+                <ul>
+                    <!-- SLIDE 1 -->
+                    <li data-transition="fade" data-slotamount="7" data-masterspeed="1500">
+                        <!-- MAIN IMAGE -->
+                        <img src="images/bg-1.jpg" alt="desk" data-bgfit="cover" data-bgposition="left top" data-bgrepeat="no-repeat">
+
+                        <!-- CAPA: Badge ubicación -->
+                        <div class="tp-caption slide1-badge" data-x="center" data-y="center" data-voffset="-210" data-speed="700" data-start="800" data-easing="Power3.easeOut" data-captionhidden="on">
+                            <i class="ion-ios-location-outline"></i> Tacámbaro, Michoacán &nbsp;·&nbsp; Desde 2015
+                        </div>
+
+                        <!-- CAPA: Logo + Título principal -->
+                        <div class="tp-caption slider-title slide1-title" data-x="center" data-y="center" data-voffset="-80" data-speed="700" data-start="1100" data-easing="Power4.easeInOut">
+                            <img src="images/logo.png" alt="Contac" class="slider-logo">
+                            <div class="slide1-brand-wrap">
+                                <span class="slide1-welcome-txt">Bienvenido a</span>
+                                <span class="slide1-brand-name">ConTac</span>
+                            </div>
+                        </div>
+
+                        <!-- CAPA: Subtítulo -->
+                        <div class="tp-caption slide1-sub" data-x="center" data-y="center" data-voffset="80" data-speed="600" data-start="1600" data-easing="Power3.easeOut" data-captionhidden="on">
+                            Tu despacho contable de confianza · Nos especializamos en ponerte al corriente con el SAT
+                        </div>
+
+                        <!-- CAPA: Botones CTA -->
+                        <div class="tp-caption slider-button slide1-btns scroll-to" data-x="center" data-y="center" data-voffset="170" data-speed="500" data-start="2100" data-easing="Power4.easeInOut" data-captionhidden="on">
+                            <a class="btn btn-slide-primary" href="#contact">Consulta gratis</a>
+                            <a class="btn btn-slide-outline" href="#about">Conócenos</a>
+                        </div>
+
+                        <!-- CAPA: Stats rápidas -->
+                        <div class="tp-caption slide1-stats" data-x="center" data-y="bottom" data-voffset="-30" data-speed="500" data-start="2500" data-easing="Power3.easeOut" data-captionhidden="on">
+                            <div class="slide-stat"><span class="slide-stat-num">450+</span><span class="slide-stat-lbl">Clientes</span></div>
+                            <div class="slide-stat-sep"></div>
+                            <div class="slide-stat"><span class="slide-stat-num">10+</span><span class="slide-stat-lbl">Años</span></div>
+                            <div class="slide-stat-sep"></div>
+                            <div class="slide-stat"><span class="slide-stat-num">1,200+</span><span class="slide-stat-lbl">Declaraciones</span></div>
+                            <div class="slide-stat-sep"></div>
+                            <div class="slide-stat"><span class="slide-stat-num">4.9 ★</span><span class="slide-stat-lbl">Google</span></div>
+                        </div>
+                    </li>
+                    <!-- SLIDE 2 -->
+                    <li data-transition="slideleft" data-slotamount="7" data-masterspeed="1500">
+                        <!-- MAIN IMAGE -->
+                        <img src="images/bg-3.jpg" alt="desk" data-bgfit="cover" data-bgposition="left top" data-bgrepeat="no-repeat">
+
+                        <!-- Badge SAT -->
+                        <div class="tp-caption slide2-badge" data-x="center" data-y="center" data-voffset="-190" data-speed="600" data-start="900" data-easing="Power3.easeOut" data-captionhidden="on">
+                            <i class="ion-ios-checkmark-outline"></i> &nbsp;Régimen RESICO · CFDI 4.0 · Declaraciones 2026
+                        </div>
+
+                        <!-- Título principal -->
+                        <div class="tp-caption slider-title slide2-title" data-x="center" data-y="center" data-voffset="-50" data-speed="700" data-start="1200" data-easing="Power4.easeInOut">
+                            Asesoría <span class="slider-accent">Contable</span><br>a tu medida
+                        </div>
+
+                        <!-- Subtítulo -->
+                        <div class="tp-caption slide2-sub" data-x="center" data-y="center" data-voffset="80" data-speed="600" data-start="1800" data-easing="Power3.easeOut" data-captionhidden="on">
+                            Evita multas y recargos del SAT. Nosotros nos encargamos de todo, tú enfócate en tu negocio.
+                        </div>
+
+                        <!-- Servicios rápidos en pills -->
+                        <div class="tp-caption slide2-pills" data-x="center" data-y="center" data-voffset="155" data-speed="500" data-start="2200" data-easing="Power3.easeOut" data-captionhidden="on">
+                            <span class="slide-pill"><i class="ion-ios-filing-outline"></i> Declaraciones</span>
+                            <span class="slide-pill"><i class="ion-ios-paper-outline"></i> CFDI 4.0</span>
+                            <span class="slide-pill"><i class="ion-ios-calculator-outline"></i> Contabilidad</span>
+                            <span class="slide-pill"><i class="ion-ios-briefcase-outline"></i> RESICO</span>
+                        </div>
+
+                        <!-- Botones -->
+                        <div class="tp-caption slider-button slide1-btns scroll-to" data-x="center" data-y="center" data-voffset="240" data-speed="500" data-start="2600" data-easing="Power4.easeInOut" data-captionhidden="on">
+                            <a class="btn btn-slide-primary" href="#services">Ver servicios</a>
+                            <a class="btn btn-slide-outline" href="#contact">Contactar</a>
+                        </div>
+                    </li>
+                    <!-- SLIDE 3 -->
+                </ul>
+            </div>
+        </div><!--full width banner-->
+
+
+
+
+
+        <section id="about" class="section-padding">
+            <div class="container">
+                <div class="row">
+                    <div class="col-sm-8 col-sm-offset-2 text-center">
+                        <div class="section-title">
+                            <h1>Despacho de <span class="colored-text">Asesoría Contable</span></h1>
+                            <span class="border-line"></span>
+                            <p class="lead subtitle-caption">
+                                Somos un despacho contable ubicado en el corazón de <span class="colored-text">Tacámbaro, Michoacán.</span> Brindamos soluciones fiscales y contables claras, oportunas y personalizadas para personas físicas y morales de la región.
+                            </p>
+                            <div class="typing-wrap">
+                                <span class="typing-prefix">Especialistas en: </span>
+                                <span id="typing-text" class="typing-text-el"></span><span class="typing-cursor-el">|</span>
+                            </div>
+                        </div>
+                    </div>
+                </div><!-- title row end-->
+
+                <div class="row">
+                    <div class="col-sm-6 margin-bottom30">
+                        <div class="feature-icon-wrap clearfix">
+                            <div class="left-side-icon">
+                                <i class="ion-ios-lightbulb-outline front-icon"></i>
+                                <i class="ion-ios-lightbulb-outline back-icon"></i>
+                            </div>
+                            <div class="features-text-right">
+                                <h3>Asesoría Experta</h3>
+                                <p>
+                                    Contamos con profesionistas certificados en materia fiscal y contable, comprometidos con mantenerte al día ante el SAT y las obligaciones estatales correspondientes.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 margin-bottom30">
+                        <div class="feature-icon-wrap clearfix">
+                            <div class="left-side-icon">
+                                <i class="ion-ios-gear-outline front-icon"></i>
+                                <i class="ion-ios-gear-outline back-icon"></i>
+                            </div>
+                            <div class="features-text-right">
+                                <h3>Atención Personalizada</h3>
+                                <p>
+                                    Cada cliente es único. Analizamos tu situación particular para ofrecerte la solución más conveniente, con comunicación directa y respuesta rápida en todo momento.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-sm-6 margin-bottom30">
+                        <div class="feature-icon-wrap clearfix">
+                            <div class="left-side-icon">
+                                <i class="ion-ios-checkmark-circle-outline front-icon"></i>
+                                <i class="ion-ios-checkmark-circle-outline back-icon"></i>
+                            </div>
+                            <div class="features-text-right">
+                                <h3>Cumplimiento Fiscal</h3>
+                                <p>
+                                    Te ayudamos a cumplir puntualmente con todas tus obligaciones ante el SAT: declaraciones mensuales, anuales, informativas y todo lo que tu régimen fiscal requiera.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 margin-bottom30">
+                        <div class="feature-icon-wrap clearfix">
+                            <div class="left-side-icon">
+                                <i class="ion-ios-people-outline front-icon"></i>
+                                <i class="ion-ios-people-outline back-icon"></i>
+                            </div>
+                            <div class="features-text-right">
+                                <h3>Compromiso Regional</h3>
+                                <p>
+                                    Somos parte de Tacámbaro y nos importa el desarrollo de nuestra comunidad. Apoyamos a negocios locales, comerciantes y emprendedores con soluciones a su medida.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="funfacts parallax-1">
+            <div class="container">
+                <div class="row">
+                    <div class="col-sm-3 margin-bottom30 text-center">
+                        <div class="fact-box">
+                            <h2><span data-count="450">0</span>+</h2>
+                            <h5>Clientes Satisfechos</h5>
+                            <span class="border-line"></span>
+                        </div>
+                    </div>
+                    <div class="col-sm-3 margin-bottom30 text-center">
+                        <div class="fact-box">
+                            <h2><span data-count="1200">0</span>+</h2>
+                            <h5>Declaraciones Presentadas</h5>
+                            <span class="border-line"></span>
+                        </div>
+                    </div>
+                    <div class="col-sm-3 margin-bottom30 text-center">
+                        <div class="fact-box">
+                            <h2><span data-count="10">0</span>+</h2>
+                            <h5>Años de Experiencia</h5>
+                            <span class="border-line"></span>
+                        </div>
+                    </div>
+                    <div class="col-sm-3 margin-bottom30 text-center">
+                        <div class="fact-box">
+                            <h2><span data-count="200">0</span>+</h2>
+                            <h5>Empresas Atendidas</h5>
+                            <span class="border-line"></span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+        <section id="services" class="section-padding">
+            <div class="container">
+                <div class="row">
+                    <div class="col-sm-8 col-sm-offset-2 text-center">
+                        <div class="section-title">
+                            <h1>Nuestros <span class="colored-text">Servicios</span></h1>
+                            <span class="border-line"></span>
+                            <p class="lead subtitle-caption">
+                                Por qué elegir <span class="colored-text">ConTac</span> en Tacámbaro, Mich.
+                            </p>
+                        </div>
+                    </div>
+                </div><!-- title row end-->
+
+                <div class="row">
+                    <div class="col-sm-6 margin-bottom30">
+                        <div class="feature-icon-wrap services-icons clearfix">
+                            <div class="left-side-icon">
+                                <i class="ion-ios-paperplane-outline front-icon"></i>
+                            </div>
+                            <div class="features-text-right">
+                                <h3>Declaración de Impuestos</h3>
+                                <p>
+                                    Preparación y presentación de declaraciones fiscales (ISR, IVA y obligaciones estatales), con revisión y optimización para aprovechar deducciones y beneficios aplicables.
+                                </p>
+                            </div>
+                        </div>
+                    </div><!--services col-->
+
+                    <div class="col-sm-6 margin-bottom30">
+                        <div class="feature-icon-wrap services-icons clearfix">
+                            <div class="left-side-icon">
+                                <i class="ion-ios-browsers-outline front-icon"></i>
+                            </div>
+                            <div class="features-text-right">
+                                <h3>Facturación Electrónica</h3>
+                                <p>
+                                    Implementación y soporte para facturación electrónica (CFDI), conciliación de comprobantes y capacitación para el correcto uso del sistema.
+                                </p>
+                            </div>
+                        </div>
+                    </div><!--services col-->
+                </div><!--services row-->
+
+                <div class="row">
+                    <div class="col-sm-6 margin-bottom30">
+                        <div class="feature-icon-wrap services-icons clearfix">
+                            <div class="left-side-icon">
+                                <i class="ion-ios-world-outline front-icon"></i>
+                            </div>
+                            <div class="features-text-right">
+                                <h3>Devolución de ISR</h3>
+                                <p>
+                                    Tramitamos y gestionamos solicitudes de devolución de ISR, preparando la documentación y seguimiento necesario ante la autoridad para maximizar probabilidades de éxito.
+                                </p>
+                            </div>
+                        </div>
+                    </div><!--services col-->
+
+                    <div class="col-sm-6 margin-bottom30">
+                        <div class="feature-icon-wrap services-icons clearfix">
+                            <div class="left-side-icon">
+                                <i class="ion-ios-color-wand-outline front-icon"></i>
+                            </div>
+                            <div class="features-text-right">
+                                <h3>Declaración Informativa (DIOT / Operaciones con Terceros)</h3>
+                                <p>
+                                    Elaboración y presentación de declaraciones informativas obligatorias, como DIOT y reportes de operaciones con terceros, cuidando la exactitud de la información.
+                                </p>
+                            </div>
+                        </div>
+                    </div><!--services col-->
+                </div><!--services row-->
+
+                <div class="row">
+                    <div class="col-sm-6 margin-bottom30">
+                        <div class="feature-icon-wrap services-icons clearfix">
+                            <div class="left-side-icon">
+                                <i class="ion-ios-crop front-icon"></i>
+                            </div>
+                            <div class="features-text-right">
+                                <h3>Contabilidad y Registro</h3>
+                                <p>
+                                    Registro contable periódico, conciliaciones bancarias y preparación de estados financieros claros para la toma de decisiones del negocio.
+                                </p>
+                            </div>
+                        </div>
+                    </div><!--services col-->
+
+                    <div class="col-sm-6 margin-bottom30">
+                        <div class="feature-icon-wrap services-icons clearfix">
+                            <div class="left-side-icon">
+                                <i class="ion-ios-people-outline front-icon"></i>
+                            </div>
+                            <div class="features-text-right">
+                                <h3>Asesoría y Atención Personalizada</h3>
+                                <p>
+                                    Soporte continuo y asesoría fiscal y contable adaptada a su empresa, con canales de contacto rápido y atención personalizada.
+                                </p>
+                            </div>
+                        </div>
+                    </div><!--services col-->
+                </div><!--services row-->
+            </div>
+        </section><!--services section end-->
+        <!-- Google Reviews Section -->
+        <section class="google-reviews-section section-padding">
+            <div class="container">
+                <div class="row">
+                    <div class="col-sm-8 col-sm-offset-2 text-center">
+                        <div class="section-title">
+                            <div class="google-badge-top">
+                                <svg width="22" height="22" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.18 1.48-4.97 2.31-8.16 2.31-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/><path fill="none" d="M0 0h48v48H0z"/></svg>
+                                <span>Reseñas de Google</span>
+                            </div>
+                            <h1 style="margin-top:16px;">Lo que dicen <span class="colored-text">nuestros clientes</span></h1>
+                            <span class="border-line"></span>
+                            <div class="google-aggregate">
+                                <span class="agg-score">4.9</span>
+                                <div class="agg-stars">★★★★★</div>
+                                <span class="agg-label">Calificación en Google</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row reviews-grid">
+                    <div class="col-sm-4 margin-bottom30">
+                        <div class="grev-card">
+                            <div class="grev-header">
+                                <div class="grev-avatar" style="background:linear-gradient(135deg,#EA4335,#c2185b);">A</div>
+                                <div class="grev-meta">
+                                    <div class="grev-name">Ana González</div>
+                                    <div class="grev-date">hace 1 semana</div>
+                                </div>
+                                <svg class="grev-google-icon" width="18" height="18" viewBox="0 0 48 48"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.18 1.48-4.97 2.31-8.16 2.31-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/><path fill="none" d="M0 0h48v48H0z"/></svg>
+                            </div>
+                            <div class="grev-stars">★★★★★</div>
+                            <p class="grev-text">"Excelente servicio, muy profesionales. Me ayudaron a ponerme al corriente con el SAT en tiempo récord. Siempre disponibles para cualquier duda. ¡Los recomiendo ampliamente!"</p>
+                        </div>
+                    </div>
+                    <div class="col-sm-4 margin-bottom30">
+                        <div class="grev-card">
+                            <div class="grev-header">
+                                <div class="grev-avatar" style="background:linear-gradient(135deg,#4285F4,#1565C0);">R</div>
+                                <div class="grev-meta">
+                                    <div class="grev-name">Roberto Martínez</div>
+                                    <div class="grev-date">hace 2 semanas</div>
+                                </div>
+                                <svg class="grev-google-icon" width="18" height="18" viewBox="0 0 48 48"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.18 1.48-4.97 2.31-8.16 2.31-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/><path fill="none" d="M0 0h48v48H0z"/></svg>
+                            </div>
+                            <div class="grev-stars">★★★★★</div>
+                            <p class="grev-text">"Recuperé mi devolución de ISR que no sabía que tenía. El proceso fue rápido y transparente. Muy buena atención y precios accesibles para Tacámbaro."</p>
+                        </div>
+                    </div>
+                    <div class="col-sm-4 margin-bottom30">
+                        <div class="grev-card">
+                            <div class="grev-header">
+                                <div class="grev-avatar" style="background:linear-gradient(135deg,#34A853,#1B5E20);">L</div>
+                                <div class="grev-meta">
+                                    <div class="grev-name">Laura Pérez</div>
+                                    <div class="grev-date">hace 1 mes</div>
+                                </div>
+                                <svg class="grev-google-icon" width="18" height="18" viewBox="0 0 48 48"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.18 1.48-4.97 2.31-8.16 2.31-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/><path fill="none" d="M0 0h48v48H0z"/></svg>
+                            </div>
+                            <div class="grev-stars">★★★★★</div>
+                            <p class="grev-text">"Empecé mi negocio sin saber nada de contabilidad. Me guiaron desde el RFC hasta la facturación CFDI 4.0. Ahora todo está en orden y puedo enfocarme en crecer."</p>
+                        </div>
+                    </div>
+                    <div class="col-sm-4 margin-bottom30">
+                        <div class="grev-card">
+                            <div class="grev-header">
+                                <div class="grev-avatar" style="background:linear-gradient(135deg,#FBBC05,#E65100);">M</div>
+                                <div class="grev-meta">
+                                    <div class="grev-name">Miguel Hernández</div>
+                                    <div class="grev-date">hace 2 meses</div>
+                                </div>
+                                <svg class="grev-google-icon" width="18" height="18" viewBox="0 0 48 48"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.18 1.48-4.97 2.31-8.16 2.31-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/><path fill="none" d="M0 0h48v48H0z"/></svg>
+                            </div>
+                            <div class="grev-stars">★★★★★</div>
+                            <p class="grev-text">"Llevan mi contabilidad hace más de 2 años. Siempre al día, sin sorpresas y con precios muy accesibles. El mejor despacho en Tacámbaro sin duda alguna."</p>
+                        </div>
+                    </div>
+                    <div class="col-sm-4 margin-bottom30">
+                        <div class="grev-card">
+                            <div class="grev-header">
+                                <div class="grev-avatar" style="background:linear-gradient(135deg,#9C27B0,#4A148C);">S</div>
+                                <div class="grev-meta">
+                                    <div class="grev-name">Sandra Morales</div>
+                                    <div class="grev-date">hace 3 meses</div>
+                                </div>
+                                <svg class="grev-google-icon" width="18" height="18" viewBox="0 0 48 48"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.18 1.48-4.97 2.31-8.16 2.31-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/><path fill="none" d="M0 0h48v48H0z"/></svg>
+                            </div>
+                            <div class="grev-stars">★★★★★</div>
+                            <p class="grev-text">"Tuve una auditoria del SAT y ConTac me apoyó en todo el proceso. Gracias a su profesionalismo salí sin ningún problema. Muy recomendados para cualquier trámite fiscal."</p>
+                        </div>
+                    </div>
+                    <div class="col-sm-4 margin-bottom30">
+                        <div class="grev-card">
+                            <div class="grev-header">
+                                <div class="grev-avatar" style="background:linear-gradient(135deg,#00AFA3,#005F59);">C</div>
+                                <div class="grev-meta">
+                                    <div class="grev-name">Carlos Ávila</div>
+                                    <div class="grev-date">hace 4 meses</div>
+                                </div>
+                                <svg class="grev-google-icon" width="18" height="18" viewBox="0 0 48 48"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.18 1.48-4.97 2.31-8.16 2.31-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/><path fill="none" d="M0 0h48v48H0z"/></svg>
+                            </div>
+                            <div class="grev-stars">★★★★★</div>
+                            <p class="grev-text">"Me inscribí al RESICO y me orientaron perfectamente sobre las ventajas fiscales. Ahora pago menos impuestos de forma legal. Excelente asesoría, muy claros y honestos."</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <div class="cta cta-bg">
+            <div class="container text-center scroll-to">
+                <h1>¿LISTO PARA PONER EN ORDEN TU CONTABILIDAD?</h1>
+                <p style="color:rgba(255,255,255,0.85); font-size:16px; margin-bottom:32px; max-width:560px; margin-left:auto; margin-right:auto;">
+                    Visítanos en Tacámbaro o escríbenos. La primera consulta es sin costo.
+                </p>
+                <a href="#contact" class="btn btn-white btn-radius btn-lg">Contáctanos ahora</a>
+            </div>
+        </div>
+
+        <section id="work" class="section-padding casos-section">
+            <div class="casos-bg-shape casos-shape-1"></div>
+            <div class="casos-bg-shape casos-shape-2"></div>
+            <div class="container">
+                <div class="row">
+                    <div class="col-sm-8 col-sm-offset-2">
+                        <div class="section-title text-center">
+                            <h1>Cómo Hemos <span class="colored-text">Ayudado</span></h1>
+                            <span class="border-line"></span>
+                            <p class="lead subtitle-caption">
+                                Negocios y familias de Tacámbaro y la región que han logrado ponerse al corriente con el SAT — <strong>sin recargos, sin multas y sin estrés.</strong>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="row casos-grid">
+
+                    <div class="col-sm-4 margin-bottom30">
+                        <div class="caso-card">
+                            <div class="caso-icon-wrap" style="background:linear-gradient(135deg,#00AFA3,#007A72);"><i class="ion-ios-cart-outline"></i></div>
+                            <div class="caso-tag">Comercio local</div>
+                            <h3 class="caso-title">Tienda de abarrotes con 3 años sin declarar</h3>
+                            <p class="caso-desc">Una pequeña tienda de Tacámbaro llegó con 3 años de declaraciones pendientes y una notificación del SAT. Presentamos todo lo atrasado, gestionamos reducción de recargos y obtuvimos su certificado de cumplimiento.</p>
+                            <div class="caso-resultado">
+                                <i class="ion-checkmark-circled"></i>
+                                <span>Al corriente · Sin multas · RFC activo</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-4 margin-bottom30">
+                        <div class="caso-card caso-card-featured">
+                            <div class="caso-badge-top"><i class="ion-star"></i> Caso destacado</div>
+                            <div class="caso-icon-wrap" style="background:linear-gradient(135deg,#f58220,#c96a0a);"><i class="ion-ios-flower-outline"></i></div>
+                            <div class="caso-tag">Servicios / Estética</div>
+                            <h3 class="caso-title">Estética con requerimiento de cobro del SAT</h3>
+                            <p class="caso-desc">Una estética de Tacámbaro recibió cobro coactivo por adeudos de IVA e ISR. Revisamos su situación, presentamos declaraciones complementarias y gestionamos un convenio de pago en 6 mensualidades ante el SAT.</p>
+                            <div class="caso-resultado">
+                                <i class="ion-checkmark-circled"></i>
+                                <span>Convenio aprobado · Negocio operando · Sin embargo</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-4 margin-bottom30">
+                        <div class="caso-card">
+                            <div class="caso-icon-wrap" style="background:linear-gradient(135deg,#4285F4,#1a56b8);"><i class="ion-wrench"></i></div>
+                            <div class="caso-tag">Independiente / Construcción</div>
+                            <h3 class="caso-title">Maestro de obras con RFC cancelado por omisiones</h3>
+                            <p class="caso-desc">Un maestro de obras tenía su RFC suspendido en RESICO. Tramitamos la reactivación, actualizamos su régimen y lo inscribimos en la plataforma de facturación del SAT para que recuperara sus contratos.</p>
+                            <div class="caso-resultado">
+                                <i class="ion-checkmark-circled"></i>
+                                <span>RFC reactivado · Facturando de nuevo · RESICO activo</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-4 margin-bottom30">
+                        <div class="caso-card">
+                            <div class="caso-icon-wrap" style="background:linear-gradient(135deg,#34A853,#1B5E20);"><i class="ion-ios-people-outline"></i></div>
+                            <div class="caso-tag">Persona física / Asalariado</div>
+                            <h3 class="caso-title">Trabajador con cuentas bancarias retenidas por SAT</h3>
+                            <p class="caso-desc">Un empleado de Tacámbaro tenía sus cuentas retenidas por adeudo fiscal de años anteriores como comerciante. Gestionamos la aclaración y logramos el levantamiento del embargo en menos de 30 días.</p>
+                            <div class="caso-resultado">
+                                <i class="ion-checkmark-circled"></i>
+                                <span>Embargo levantado · Cuentas liberadas · Resuelto</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-4 margin-bottom30">
+                        <div class="caso-card">
+                            <div class="caso-icon-wrap" style="background:linear-gradient(135deg,#9C27B0,#4A148C);"><i class="ion-ios-home-outline"></i></div>
+                            <div class="caso-tag">Arrendamiento / Inmuebles</div>
+                            <h3 class="caso-title">Propietario sin declarar rentas por 4 años</h3>
+                            <p class="caso-desc">Un propietario de locales del centro de Tacámbaro no sabía que debía declarar sus rentas. Regularizamos 4 años pendientes y lo inscribimos correctamente en el régimen de arrendamiento sin sanción.</p>
+                            <div class="caso-resultado">
+                                <i class="ion-checkmark-circled"></i>
+                                <span>4 años regularizados · Sin sanción · Régimen correcto</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-4 margin-bottom30">
+                        <div class="caso-card">
+                            <div class="caso-icon-wrap" style="background:linear-gradient(135deg,#EA4335,#b71c1c);"><i class="ion-fork"></i></div>
+                            <div class="caso-tag">Restaurante / Alimentos</div>
+                            <h3 class="caso-title">Restaurante con carta invitación del SAT</h3>
+                            <p class="caso-desc">Un restaurante familiar recibió carta invitación del SAT por inconsistencias en CFDI. Corregimos la facturación, presentamos declaraciones complementarias y respondimos al SAT evitando por completo la auditoría formal.</p>
+                            <div class="caso-resultado">
+                                <i class="ion-checkmark-circled"></i>
+                                <span>Auditoría evitada · Errores corregidos · Tranquilidad</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="row">
+                    <div class="col-sm-8 col-sm-offset-2 text-center" style="margin-top:20px;">
+                        <div class="caso-cta-box">
+                            <p class="caso-cta-text">¿Tu negocio se parece a alguno de estos casos?<br><strong>No esperes a que el SAT te contacte primero.</strong></p>
+                            <a href="#contact" class="btn caso-cta-btn">Hablemos hoy mismo</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <section id="blog" class="section-padding">
+            <div class="container">
+                <div class="row">
+                    <div class="col-sm-8 col-sm-offset-2">
+                        <div class="section-title text-center">
+                            <h1>Noticias <span class="colored-text">SAT 2026</span></h1>
+                            <span class="border-line"></span>
+                            <p class="lead subtitle-caption">
+                                Las últimas actualizaciones fiscales y contables del SAT. Haz clic en cada nota para leer la fuente oficial.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="news-wrapper container-fluid">
+                <div class="row">
+                    <div class="col-sm-6 text-center no-padding">
+                        <a class="news-inner" href="https://www.sat.gob.mx/consulta/83325/nueva-aplicacion-de-declaracion-anual-de-personas-fisicas" target="_blank" rel="noopener" style="background:url(images/bg-1.jpg) no-repeat; background-size: cover;">
+                            <div class="post-overlay"></div>
+                            <div class="post-preview-content">
+                                <h4 class="date">Junio 2026 · SAT.gob.mx</h4>
+                                <h2 class="title">SAT lanza nueva versión del portal de declaración anual para personas físicas</h2>
+                                <span class="border-line"></span>
+                                <p class="author">Fuente: sat.gob.mx — ConTac te ayuda a usarlo</p>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="col-sm-6 text-center no-padding">
+                        <a class="news-inner" href="https://www.sat.gob.mx/consulta/91447/conoce-el-regimen-simplificado-de-confianza" target="_blank" rel="noopener" style="background:url(images/bg-2.jpg) no-repeat; background-size: cover;">
+                            <div class="post-overlay"></div>
+                            <div class="post-preview-content">
+                                <h4 class="date">Mayo 2026 · SAT.gob.mx</h4>
+                                <h2 class="title">RESICO 2026: el SAT actualiza tasas y obligaciones del Régimen Simplificado de Confianza</h2>
+                                <span class="border-line"></span>
+                                <p class="author">Fuente: sat.gob.mx — Pregúntanos si te conviene</p>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="col-sm-6 text-center no-padding">
+                        <a class="news-inner" href="https://www.sat.gob.mx/tramites/20477/genera-tu-factura-electronica-(cfdi)" target="_blank" rel="noopener" style="background:url(images/bg-3.jpg) no-repeat; background-size: cover;">
+                            <div class="post-overlay"></div>
+                            <div class="post-preview-content">
+                                <h4 class="date">Abril 2026 · SAT.gob.mx</h4>
+                                <h2 class="title">CFDI 4.0 obligatorio: validación de domicilio fiscal y código postal en todas las facturas</h2>
+                                <span class="border-line"></span>
+                                <p class="author">Fuente: sat.gob.mx — Nosotros lo configuramos por ti</p>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="col-sm-6 text-center no-padding">
+                        <a class="news-inner" href="https://www.sat.gob.mx/consulta/83482/plazos-y-fechas-limite-de-pago" target="_blank" rel="noopener" style="background:url(images/bg-1.jpg) no-repeat; background-size: cover;">
+                            <div class="post-overlay"></div>
+                            <div class="post-preview-content">
+                                <h4 class="date">Marzo 2026 · SAT.gob.mx</h4>
+                                <h2 class="title">Calendario SAT 2026: fechas límite de declaraciones mensuales, anuales e informativas</h2>
+                                <span class="border-line"></span>
+                                <p class="author">Fuente: sat.gob.mx — No pierdas ninguna fecha</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="clearfix"></div>
+        </section>
+
+        <section id="contact" class="section-padding">
+            <div class="container">
+                <!-- Datos de contacto -->
+                <div class="row">
+                    <div class="col-sm-10 col-sm-offset-1">
+                        <div class="row contact-details">
+                            <div class="col-sm-4 margin-bottom30 text-center">
+                                <i class="ion-ios-location-outline"></i>
+                                <h4>Fray Alonso de la Veracruz 108,<br>Centro, Tacámbaro, Mich.</h4>
+                            </div>
+                            <div class="col-sm-4 margin-bottom30 text-center">
+                                <i class="ion-ios-email-outline"></i>
+                                <h4>contacto@contac.mx</h4>
+                            </div>
+                            <div class="col-sm-4 margin-bottom30 text-center">
+                                <i class="ion-ios-telephone-outline"></i>
+                                <h4>Llámanos o escríbenos<br>por WhatsApp</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Formulario + Mapa -->
+                <div class="row">
+                    <!-- Formulario -->
+                    <div class="col-sm-5">
+                        <form name="sentMessage" class="contact-form" method="post" novalidate>
+                            <h3>Envíanos un mensaje</h3>
+                            <div class="row">
+                                <div class="col-md-12">
+                                    <div class="row control-group">
+                                        <div class="form-group col-xs-12 controls">
+                                            <input type="text" class="form-control" placeholder="Nombre completo" id="name" required data-validation-required-message="Por favor ingresa tu nombre.">
+                                            <p class="help-block"></p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-12">
+                                    <div class="row control-group">
+                                        <div class="form-group col-xs-12 controls">
+                                            <input type="email" class="form-control" placeholder="Correo electrónico" id="email" required data-validation-required-message="Por favor ingresa tu correo electrónico.">
+                                            <p class="help-block"></p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="row control-group">
+                                <div class="form-group col-xs-12 controls">
+                                    <input type="tel" class="form-control" placeholder="Teléfono / WhatsApp" id="phone" required data-validation-required-message="Por favor ingresa tu número.">
+                                    <p class="help-block"></p>
+                                </div>
+                            </div>
+                            <div class="row control-group">
+                                <div class="form-group col-xs-12 controls">
+                                    <textarea rows="5" class="form-control" placeholder="¿En qué podemos ayudarte?" id="message" required data-validation-required-message="Por favor ingresa un mensaje."></textarea>
+                                    <p class="help-block"></p>
+                                </div>
+                            </div>
+                            <br>
+                            <div id="success"></div>
+                            <div class="row">
+                                <div class="form-group col-xs-12 text-right">
+                                    <button type="submit" class="btn btn-white btn-lg">Enviar mensaje</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+
+                    <!-- Mapa -->
+                    <div class="col-sm-7">
+                        <div class="map-wrapper">
+                            <iframe
+                                src="https://maps.google.com/maps?q=Fray+Alonso+de+la+Veracruz+108,+Centro,+61650+Tac%C3%A1mbaro+de+Codallos,+Mich.,+M%C3%A9xico&output=embed"
+                                width="100%"
+                                height="420"
+                                style="border:0; border-radius: 18px; display:block;"
+                                allowfullscreen=""
+                                loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"
+                                title="Ubicación ConTac — Tacámbaro, Michoacán">
+                            </iframe>
+                            <div class="map-address-chip">
+                                <i class="ion-ios-location-outline"></i>
+                                Fray Alonso de la Veracruz 108, Centro, Tacámbaro, Mich.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <div class="container text-center">
+                <span class="alo">ConTac</span>
+                <p style="color:rgba(255,255,255,0.55); font-size:13px; margin-bottom:16px; letter-spacing:0.03em;">
+                    Despacho de Asesoría Contable — Tacámbaro, Michoacán
+                </p>
+                <ul class="social list-inline">
+                    <li><a href="#"><i class="icon icon-social-facebook"></i></a></li>
+                    <li><a href="#"><i class="icon icon-social-twitter"></i></a></li>
+                    <li><a href="https://wa.me/" target="_blank"><i class="ion-social-whatsapp"></i></a></li>
+                </ul>
+                <span class="copyright">
+                    &copy; 2026 ConTac — Fray Alonso de la Veracruz 108, Centro, Tacámbaro, Mich. &nbsp;|&nbsp;
+                    Todos los derechos reservados Raíz Studio.
+                </span>
+            </div>
+        </footer>
+        <!-- WhatsApp Float -->
+        <a href="https://wa.me/524591075868?text=Hola%2C%20me%20gustar%C3%ADa%20informaci%C3%B3n%20sobre%20sus%20servicios%20contables."
+           target="_blank"
+           class="wa-float-btn"
+           aria-label="Chatea por WhatsApp"
+           id="waBtn">
+            <div class="wa-pulse-ring"></div>
+            <div class="wa-pulse-ring wa-ring-2"></div>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="28" height="28" fill="white">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+            </svg>
+            <span class="wa-tooltip">¿Hablamos?</span>
+        </a>
+
+        <!-- jQuery (necessary for Bootstrap's JavaScript plugins) -->
+        <script src="js/jquery.min.js" type="text/javascript"></script>
+        <script src="js/moderniz.min.js" type="text/javascript"></script>
+        <script src="js/jquery.easing.1.3.js" type="text/javascript"></script>
+        <!-- bootstrap js-->
+        <script src="bootstrap/js/bootstrap.min.js" type="text/javascript"></script>
+        <script type="text/javascript" src="js/jquery.flexslider-min.js"></script>
+        <script type="text/javascript" src="js/parallax.min.js"></script> 
+        <script type="text/javascript" src="js/jquery.prettyPhoto.js"></script>	       
+        <script type="text/javascript" src="js/jqBootstrapValidation.js"></script>
+        <!--revolution slider scripts-->
+        <script src="rs-plugin/js/jquery.themepunch.tools.min.js" type="text/javascript"></script>
+        <script src="rs-plugin/js/jquery.themepunch.revolution.min.js" type="text/javascript"></script>  
+        <script src="js/template.js" type="text/javascript"></script>
+        <!-- Animaciones y modernización 2026 -->
+        <script src="js/modern.js" type="text/javascript"></script>
+
+    </body>
+</html>
